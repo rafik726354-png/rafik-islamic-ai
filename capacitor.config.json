@@ -1,0 +1,9 @@
+{
+  "appId": "com.rafik.islamicai",
+  "appName": "Rafik Islamic AI",
+  "webDir": "dist",
+  "backgroundColor": "#FFF7D6",
+  "android": {
+    "allowMixedContent": false
+  }
+}
